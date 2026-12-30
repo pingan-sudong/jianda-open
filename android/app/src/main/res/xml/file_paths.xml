@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="my_images" path="." />
+    <cache-path name="my_cache_images" path="." />
+    <!-- DownloadManager 下载的 APK 落在公共 Downloads 目录，用 FileProvider 授权读取后安装 -->
+    <external-path name="downloads" path="Download/" />
+    <external-files-path name="external_downloads" path="Download/" />
+</paths>
