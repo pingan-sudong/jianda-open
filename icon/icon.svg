@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#0B2F63"/>
+  <text x="264" y="193" text-anchor="middle" dominant-baseline="central"
+        font-family="Noto Sans CJK SC, Source Han Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="92" font-weight="900" letter-spacing="16" fill="#FFFFFF">检答</text>
+  <text x="264" y="318" text-anchor="middle" dominant-baseline="central"
+        font-family="Noto Sans CJK SC, Source Han Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="92" font-weight="900" letter-spacing="16" fill="#FFFFFF">精选</text>
+</svg>

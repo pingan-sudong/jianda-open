@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">检答网精选荟萃</string>
+    <string name="title_activity_main">检答网精选荟萃</string>
+    <string name="package_name">com.sudong.jianda</string>
+    <string name="custom_url_scheme">com.sudong.jianda</string>
+</resources>
